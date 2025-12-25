@@ -1,0 +1,2 @@
+# AI-WeChat
+friend
